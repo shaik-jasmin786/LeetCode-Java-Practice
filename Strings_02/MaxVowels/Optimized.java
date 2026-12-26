@@ -9,7 +9,7 @@ public class Optimized {
                 count++;
             }
         }
-        int maxcount=0;
+        int maxcount=count;
         for(int i=k;i<s.length();i++){
             if(isVowel(s.charAt(i-k))){
                 count--;
